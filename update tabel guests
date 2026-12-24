@@ -1,0 +1,2 @@
+ALTER TABLE `guests`
+ADD COLUMN `institution` VARCHAR(150) NULL DEFAULT NULL AFTER `guest_name`;
